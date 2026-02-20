@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Próximo Capítulo - Zen Body Healing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --brand-navy: #1C2833;
+            --brand-gold: #D4AF37;
+            --brand-gold-light: #F9E79F;
+            --brand-spa-blue: #A3E4D7;
+            --brand-cream: #FDFBF7;
+            --brand-white: #FFFFFF;
+            --brand-text-dark: #2C3E50;
+            --brand-text-light: #7F8C8D;
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        body { 
+            font-family: 'Lato', sans-serif; 
+            background-color: var(--brand-cream); 
+            color: var(--brand-text-dark); 
+            line-height: 1.7;
+        }
+        
+        h1, h2, h3, h4, .font-serif-main { font-family: 'Playfair Display', serif; }
+        .font-serif-accent { font-family: 'Cormorant Garamond', serif; }
+
+        .fade-in-element { opacity: 0; transform: translateY(30px); transition: opacity 1s ease-out, transform 1s ease-out; }
+        .fade-in-element.is-visible { opacity: 1; transform: translateY(0); }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.03);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-soft-gradient {
+            background: radial-gradient(circle at top right, rgba(163, 228, 215, 0.15), transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(212, 175, 55, 0.1), transparent 40%);
+        }
+
+        .divider-elegant {
+            height: 1px;
+            width: 80px;
+            background: linear-gradient(90deg, transparent, var(--brand-gold), transparent);
+            margin: 2rem auto;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--brand-gold), rgba(212,175,55,0.1));
+        }
+
+        .btn-elegant {
+            background: linear-gradient(135deg, #1C2833 0%, #2C3E50 100%);
+            color: var(--brand-gold);
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 25px rgba(28, 40, 51, 0.2);
+        }
+        .btn-elegant:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 15px 35px rgba(28, 40, 51, 0.3); 
+            color: #FFF;
+        }
+
+        .icon-circle {
+            width: 60px; height: 60px;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            background: var(--brand-cream);
+            border: 1px solid var(--brand-gold-light);
+            color: var(--brand-gold);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Novas Classes para Elementos Gráficos */
+        .progress-track {
+            width: 100%;
+            height: 6px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+        .progress-fill {
+            height: 100%;
+            background: var(--brand-gold);
+            border-radius: 10px;
+        }
+        .flow-arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--brand-gold);
+            font-size: 1.2rem;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body class="bg-soft-gradient">
+
+    <main>
+        <!-- SEÇÃO 1: HERO (O CONVITE) -->
+        <section class="min-h-screen flex flex-col items-center justify-center text-center px-6 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-30">
+                <svg class="absolute -top-[10%] -right-[10%] w-[50%] h-[50%] text-brand-gold/10" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="currentColor" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,81.3,-46.1C90.8,-33.1,96.8,-16.6,96.5,-0.2C96.2,16.2,89.5,32.4,80.1,45.4C70.7,58.4,58.5,68.2,44.5,75.4C30.5,82.6,15.2,87.2,-0.2,87.6C-15.7,87.9,-31.4,83.9,-45.4,76.5C-59.4,69.1,-71.7,58.3,-80.4,44.7C-89.1,31.1,-94.2,15.5,-93.8,0.2C-93.4,-15,-87.5,-30,-78.5,-42.6C-69.5,-55.2,-57.4,-65.4,-43.6,-73.1C-29.8,-80.8,-14.9,-86,0.6,-87C16.1,-88,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+                </svg>
+            </div>
+
+            <div class="max-w-4xl z-10 fade-in-element pt-20">
+                <p class="font-serif-accent italic text-2xl text-brand-gold mb-6">Master Plan 2026</p>
+                <h1 class="text-5xl md:text-7xl font-bold text-brand-navy leading-tight mb-8">
+                    O Próximo Capítulo do <br>
+                    <span class="gold-gradient-text">Zen Body Healing</span>
+                </h1>
+                
+                <div class="divider-elegant"></div>
+                
+                <p class="mt-6 text-xl md:text-2xl font-light text-brand-text-dark max-w-3xl mx-auto">
+                    Você construiu um negócio maravilhoso em Miami. <br>
+                    Agora, é hora de dar o próximo passo: deixar de ser apenas a dona da clínica e se tornar a <strong class="font-semibold text-brand-gold">Verdadeira Gestora</strong> do seu negócio.
+                </p>
+            </div>
+            
+            <div class="mt-20 animate-bounce text-brand-gold">
+                <a href="#reconhecimento"><i class="fas fa-chevron-down text-2xl opacity-70 hover:opacity-100 transition-opacity"></i></a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: RECONHECIMENTO & O PONTO DE VIRAGEM -->
+        <section id="reconhecimento" class="py-24 px-6 relative">
+            <div class="container mx-auto max-w-5xl">
+                <div class="glass-card rounded-[2.5rem] p-10 md:p-16 fade-in-element">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl md:text-4xl font-serif-main text-brand-navy mb-4">O Teto do Crescimento</h2>
+                        <p class="font-serif-accent italic text-xl md:text-2xl text-brand-text-light">
+                            O que te trouxe até aqui não é o que vai te levar adiante.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <p class="mb-6 text-lg text-brand-text-dark">
+                                Todo o seu sucesso até hoje veio de indicações e do boca a boca. Isso prova que o seu serviço é excelente.
+                            </p>
+                            <p class="mb-6 text-lg text-brand-text-dark">
+                                Mas depender apenas de indicações cria um <span class="font-bold text-brand-navy">negócio sem controle</span>. Hoje, o poder de ditar o ritmo da clínica não está nas suas mãos. Ele está na "sorte" de alguém te indicar e nas mãos das profissionais que executam o serviço.
+                            </p>
+                            
+                            <!-- Gráfico Visual Simples -->
+                            <div class="flex items-center gap-4 mt-8 bg-brand-cream p-4 rounded-xl border border-brand-gold/30">
+                                <div class="text-center">
+                                    <i class="fas fa-random text-gray-400 text-2xl mb-2"></i>
+                                    <p class="text-xs font-bold text-gray-500 uppercase">Hoje: Sorte</p>
+                                </div>
+                                <div class="flex-grow border-t-2 border-dashed border-gray-300 relative">
+                                    <i class="fas fa-arrow-right absolute -top-3 right-0 text-gray-400"></i>
+                                </div>
+                                <div class="text-center">
+                                    <i class="fas fa-cogs text-brand-gold text-2xl mb-2"></i>
+                                    <p class="text-xs font-bold text-brand-navy uppercase">Amanhã: Sistema</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-brand-navy p-8 rounded-3xl text-brand-cream relative overflow-hidden">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-gold opacity-10 rounded-bl-full"></div>
+                            <h3 class="text-2xl font-serif-main text-brand-gold mb-4">A Virada de Chave</h3>
+                            <p class="font-light leading-relaxed">
+                                O seu tratamento médico até Julho não é um problema. É um aviso para você mudar de cadeira.
+                            </p>
+                            <div class="divider-elegant mx-0 my-4 opacity-50"></div>
+                            <p class="font-serif-accent italic text-lg">
+                                Como você não pode tocar nos pacientes, este é o momento perfeito para construir a única coisa que fará o Zen Body crescer com segurança: <strong class="text-brand-gold font-normal">Uma máquina de vendas que trabalha para você.</strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: O DIAGNÓSTICO (O QUE ESTÁ TRAVANDO) -->
+        <section class="py-24 px-6">
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-16 fade-in-element">
+                    <h2 class="text-4xl font-serif-main text-brand-navy mb-4">Os 3 Vazamentos do Negócio</h2>
+                    <p class="font-serif-accent italic text-2xl text-brand-gold">
+                        Onde você está perdendo o controle (e o dinheiro).
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 relative">
+                    <!-- Linha conectando os cards (Visível apenas em Desktop) -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent -z-10"></div>
+
+                    <!-- Vazamento 1 -->
+                    <div class="glass-card p-10 rounded-3xl fade-in-element relative bg-white">
+                        <div class="icon-circle mx-auto"><i class="fas fa-faucet"></i></div>
+                        <h3 class="text-xl font-serif-main text-brand-navy mb-4 text-center">A Torneira Seca</h3>
+                        <p class="text-brand-text-light text-sm text-center">
+                            Você não tem uma torneira de clientes que possa abrir quando quiser. Se ninguém te indicar nesta semana, a clínica fica vazia. Você depende 100% de fatores externos.
+                        </p>
+                    </div>
+                    <!-- Vazamento 2 -->
+                    <div class="glass-card p-10 rounded-3xl fade-in-element relative bg-white delay-100">
+                        <div class="icon-circle mx-auto"><i class="fas fa-door-open"></i></div>
+                        <h3 class="text-xl font-serif-main text-brand-navy mb-4 text-center">A Porta de Saída</h3>
+                        <p class="text-brand-text-light text-sm text-center">
+                            O tratamento deveria durar um ano. Mas as meninas dão alta rápida para abrir espaço na agenda delas. O cliente vai embora muito antes da hora, e você perde meses de faturamento.
+                        </p>
+                    </div>
+                    <!-- Vazamento 3 -->
+                    <div class="glass-card p-10 rounded-3xl fade-in-element relative bg-white delay-200">
+                        <div class="icon-circle mx-auto"><i class="fas fa-hand-holding-usd"></i></div>
+                        <h3 class="text-xl font-serif-main text-brand-navy mb-4 text-center">O Dinheiro Longe</h3>
+                        <p class="text-brand-text-light text-sm text-center">
+                            O cliente paga, o dinheiro cai na conta das colaboradoras e você tem que esperar. Esse modelo tira o seu poder. O dinheiro do seu negócio tem que cair na SUA conta primeiro.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: A MATEMÁTICA (BARRAS VISUAIS DE CUSTO) -->
+        <section class="py-24 px-6 bg-brand-navy text-brand-cream relative">
+            <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/black-linen.png')]"></div>
+            <div class="container mx-auto max-w-4xl relative z-10">
+                <div class="text-center mb-16 fade-in-element">
+                    <h2 class="text-4xl font-serif-main text-brand-gold mb-4">O Dinheiro Deixado na Mesa</h2>
+                    <p class="font-serif-accent italic text-2xl text-brand-spa-blue">
+                        A diferença visual entre esperar a sorte e ter um sistema.
+                    </p>
+                    <div class="divider-elegant opacity-30"></div>
+                </div>
+                
+                <div class="bg-white/5 border border-white/10 p-10 md:p-14 rounded-[3rem] backdrop-blur-md fade-in-element">
+                    <div class="space-y-10">
+                        
+                        <!-- Gráfico 1 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="text-lg font-serif-main text-brand-cream">Falta de Clientes Novos</h4>
+                                <span class="text-xl font-bold text-brand-gold">US$ 3.000 a US$ 5.000 / Mês</span>
+                            </div>
+                            <p class="text-sm font-light text-gray-400 mb-3">Valor perdido por não ter anúncios rodando para atrair pessoas ativamente.</p>
+                            <!-- Visual Bar -->
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-gray-500 w-12">Hoje</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 20%; background: #7F8C8D;"></div></div>
+                            </div>
+                            <div class="flex items-center gap-3 mt-2">
+                                <span class="text-xs text-brand-gold w-12">Potencial</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- Gráfico 2 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="text-lg font-serif-main text-brand-cream">Vendas Perdidas no WhatsApp</h4>
+                                <span class="text-xl font-bold text-brand-gold">US$ 2.000 a US$ 4.000 / Mês</span>
+                            </div>
+                            <p class="text-sm font-light text-gray-400 mb-3">Pessoas que perguntam, mas desistem por falta de uma conversa estratégica e persuasiva.</p>
+                            <!-- Visual Bar -->
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-gray-500 w-12">Hoje</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 30%; background: #7F8C8D;"></div></div>
+                            </div>
+                            <div class="flex items-center gap-3 mt-2">
+                                <span class="text-xs text-brand-gold w-12">Potencial</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- Gráfico 3 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <h4 class="text-lg font-serif-main text-brand-cream">Altas Precoces & Fim da Linha</h4>
+                                <span class="text-xl font-bold text-brand-gold">US$ 4.000 a US$ 6.000 / Mês</span>
+                            </div>
+                            <p class="text-sm font-light text-gray-400 mb-3">O cliente que compra só uma vez e vai embora, em vez de ficar 1 ano comprando novos pacotes.</p>
+                            <!-- Visual Bar -->
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-gray-500 w-12">Hoje</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 25%; background: #7F8C8D;"></div></div>
+                            </div>
+                            <div class="flex items-center gap-3 mt-2">
+                                <span class="text-xs text-brand-gold w-12">Potencial</span>
+                                <div class="progress-track"><div class="progress-fill" style="width: 100%;"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- Resumo Visual -->
+                        <div class="pt-8 mt-4 border-t border-white/10 text-center">
+                            <p class="text-sm uppercase tracking-widest text-brand-spa-blue mb-3">Resumo do Ano Inteiro</p>
+                            <div class="flex items-center justify-center gap-4">
+                                <div class="text-4xl md:text-6xl font-serif-main text-brand-gold">
+                                    US$ 108.000 a US$ 180.000
+                                </div>
+                            </div>
+                            <p class="mt-4 font-serif-accent italic text-xl text-gray-300 max-w-2xl mx-auto">
+                                Esse dinheiro já existe em Miami. Só precisamos criar a ponte para que ele chegue até a sua clínica.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: A SOLUÇÃO (OS 2 PILARES COM FLUXOGRAMA) -->
+        <section class="py-24 px-6">
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-16 fade-in-element">
+                    <h2 class="text-4xl font-serif-main text-brand-navy mb-4">A Estrutura da Gestora</h2>
+                    <p class="font-serif-accent italic text-2xl text-brand-gold">
+                        Nós vamos construir dois pilares simples e muito fortes.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Pilar 1 -->
+                    <div class="glass-card p-10 rounded-[2.5rem] fade-in-element flex flex-col h-full border-t-4 border-brand-navy">
+                        <div class="text-brand-navy mb-4 text-3xl"><i class="fas fa-bullseye"></i></div>
+                        <h3 class="text-2xl font-serif-main text-brand-navy mb-2">1. Máquina de Atração</h3>
+                        <p class="font-serif-accent italic text-brand-gold text-lg mb-4">Tráfego Pago (Anúncios)</p>
+                        
+                        <p class="text-brand-text-dark mb-6 text-sm leading-relaxed font-medium">
+                            O verdadeiro valor dos anúncios não é aparecer na internet, é a <strong class="text-brand-navy">inteligência</strong> por trás deles. Nós lemos os números diários de quem clica e de quem ignora (<strong class="text-brand-gold">Dados</strong>). Isso nos diz exatamente o que as mulheres em Miami querem ouvir (<strong class="text-brand-navy">Estratégia</strong>). Com o plano em mãos, subimos o vídeo perfeito (<strong class="text-brand-gold">Ação</strong>). Esse vídeo toca na dor certa, criando a vontade imediata de ser cuidada por você (<strong class="text-brand-navy">Desejo</strong>). E quando ela deseja a sua excelência, ela paga o pacote completo (<strong class="text-brand-gold">Dinheiro</strong>).
+                        </p>
+
+                        <!-- Fluxograma Simples -->
+                        <div class="flex items-center justify-between bg-brand-navy/5 rounded-full px-4 py-2 mb-6">
+                            <span class="text-xs font-bold text-brand-navy">Ver o Anúncio</span>
+                            <i class="fas fa-arrow-right text-brand-gold text-sm"></i>
+                            <span class="text-xs font-bold text-brand-navy">Chamar no WhatsApp</span>
+                            <i class="fas fa-arrow-right text-brand-gold text-sm"></i>
+                            <span class="text-xs font-bold text-brand-gold bg-brand-navy px-3 py-1 rounded-full">Passar o Cartão</span>
+                        </div>
+                        
+                        <div class="bg-white rounded-xl p-6 border border-brand-gold/20 flex-grow">
+                            <h4 class="text-sm uppercase tracking-widest text-brand-navy font-bold mb-4">O que eu farei por você:</h4>
+                            <ul class="space-y-3 text-sm text-brand-text-dark">
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Criar e cuidar dos anúncios no Instagram/Facebook todo dia.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Editar os vídeos de forma profissional para prender a atenção.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Escrever exatamente o que você deve falar nos vídeos (roteiros).</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Ajudar a melhorar as respostas no WhatsApp para fechar mais vendas.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Configurar toda a parte chata e técnica por trás das páginas.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 2 -->
+                    <div class="glass-card p-10 rounded-[2.5rem] fade-in-element flex flex-col h-full border-t-4 border-brand-gold">
+                        <div class="text-brand-gold mb-4 text-3xl"><i class="fas fa-gem"></i></div>
+                        <h3 class="text-2xl font-serif-main text-brand-navy mb-2">2. Marca Forte e Desejada</h3>
+                        <p class="font-serif-accent italic text-brand-gold text-lg mb-4">Conteúdo Estratégico</p>
+                        
+                        <p class="text-brand-text-dark mb-6 text-sm leading-relaxed font-medium">
+                            O valor real do conteúdo não é ter um Instagram bonito, é construir um <strong class="text-brand-navy">escudo para a sua empresa</strong>. Nós pegamos as dúvidas que os seus clientes sempre têm (<strong class="text-brand-gold">Dados</strong>) e montamos um calendário focado em resolver isso (<strong class="text-brand-navy">Estratégia</strong>). Ao publicarmos esses vídeos (<strong class="text-brand-gold">Ação</strong>), posicionamos a marca Zen Body como a única escolha segura. A cliente confia no <em class="text-brand-navy">método</em>, não em quem faz a massagem. O encanto por esse nível de serviço fica tão forte (<strong class="text-brand-navy">Desejo</strong>), que o preço vira apenas um detalhe na hora de fechar negócio (<strong class="text-brand-gold">Dinheiro</strong>).
+                        </p>
+
+                        <!-- Fluxograma Simples -->
+                        <div class="flex items-center justify-between bg-brand-gold/10 rounded-full px-4 py-2 mb-6">
+                            <span class="text-xs font-bold text-brand-navy">Chamar Atenção</span>
+                            <i class="fas fa-sync-alt text-brand-gold text-sm"></i>
+                            <span class="text-xs font-bold text-brand-navy">Ensinar a Importância</span>
+                            <i class="fas fa-sync-alt text-brand-gold text-sm"></i>
+                            <span class="text-xs font-bold text-brand-navy">Vender o Pacote</span>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-6 border border-brand-gold/20 flex-grow">
+                            <h4 class="text-sm uppercase tracking-widest text-brand-navy font-bold mb-4">O que eu farei por você:</h4>
+                            <ul class="space-y-3 text-sm text-brand-text-dark">
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Montar a estratégia exata do que postar em cada dia do mês.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Criar um calendário para o Feed, Stories e Destaques.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Fazer o cliente se apaixonar pela *Clínica* e pelo *Método*.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Cortar, legendar e deixar os vídeos bonitos para as redes.</span></li>
+                                <li class="flex items-start gap-2"><i class="fas fa-check text-brand-gold text-xs mt-1"></i> <span>Analisar os números para saber o que o seu cliente mais gosta de ver.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Novo Bloco Visual de Valor Movido para Baixo e com Copy Ajustada -->
+                <div class="mt-16 bg-white/60 backdrop-blur-md p-8 rounded-3xl border border-brand-gold/30 shadow-sm fade-in-element">
+                    <p class="text-center text-brand-text-dark font-medium text-lg mb-8">
+                        O verdadeiro valor não está apenas em fazer anúncios ou postar no Instagram. O segredo é o que acontece nos bastidores. Esta é a <strong class="text-brand-navy">fórmula de conversão do sistema</strong>:
+                    </p>
+                    
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                        <!-- Step 1 -->
+                        <div class="text-center flex-1">
+                            <div class="w-14 h-14 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-3 text-gray-500 shadow-inner">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-brand-navy mb-1">Dados</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">Lemos os números e atitudes dos clientes.</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-brand-gold/40 rotate-90 md:rotate-0 my-2 md:my-0"></i>
+                        
+                        <!-- Step 2 -->
+                        <div class="text-center flex-1">
+                            <div class="w-14 h-14 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-3 text-gray-600 shadow-inner">
+                                <i class="fas fa-chess-knight"></i>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-brand-navy mb-1">Estratégia</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">Transformamos a leitura em um plano claro.</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-brand-gold/40 rotate-90 md:rotate-0 my-2 md:my-0"></i>
+                        
+                        <!-- Step 3 -->
+                        <div class="text-center flex-1">
+                            <div class="w-14 h-14 bg-brand-gold/10 rounded-full flex items-center justify-center mx-auto mb-3 text-brand-gold border border-brand-gold/30">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-1">Ação</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">Executamos o plano com precisão visual e texto.</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-brand-gold/40 rotate-90 md:rotate-0 my-2 md:my-0"></i>
+                        
+                        <!-- Step 4 -->
+                        <div class="text-center flex-1">
+                            <div class="w-14 h-14 bg-brand-spa-blue/20 rounded-full flex items-center justify-center mx-auto mb-3 text-brand-spa-blue border border-brand-spa-blue/30">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-brand-navy mb-1">Desejo</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">O cliente sente que você é a única opção segura.</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-brand-gold/40 rotate-90 md:rotate-0 my-2 md:my-0"></i>
+                        
+                        <!-- Step 5 -->
+                        <div class="text-center flex-1">
+                            <div class="w-14 h-14 bg-brand-navy rounded-full flex items-center justify-center mx-auto mb-3 text-brand-gold shadow-lg">
+                                <i class="fas fa-wallet"></i>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-brand-navy mb-1">Dinheiro</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">O agendamento pago entra na sua conta.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: ROADMAP DA TRANSIÇÃO -->
+        <section class="py-24 px-6 bg-white">
+            <div class="container mx-auto max-w-4xl relative">
+                <div class="text-center mb-16 fade-in-element">
+                    <h2 class="text-4xl font-serif-main text-brand-navy mb-4">O Mapa dos 90 Dias</h2>
+                    <p class="font-serif-accent italic text-2xl text-brand-text-light">
+                        O que faremos, passo a passo, para tirar isso do papel.
+                    </p>
+                </div>
+
+                <div class="relative pl-10 fade-in-element">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Mês 1 -->
+                    <div class="mb-12 relative">
+                        <div class="absolute -left-[45px] top-1 w-6 h-6 rounded-full bg-brand-gold border-4 border-white shadow-md flex items-center justify-center text-[10px] text-white font-bold">1</div>
+                        <h4 class="text-2xl font-serif-main text-brand-navy mb-3">Mês 1: A Construção da Base</h4>
+                        <div class="text-brand-text-light space-y-3 bg-brand-cream p-6 rounded-2xl border border-gray-100 shadow-sm">
+                            <p><strong class="text-brand-navy">Dias 1 a 7 (Planejamento):</strong> Mergulhamos no seu negócio. Faremos o cronograma, definiremos o orçamento pros anúncios e deixaremos toda a estratégia pronta.</p>
+                            <p><strong class="text-brand-navy">Dias 8 a 15 (Ação):</strong> A página de vendas vai pro ar. Você grava os primeiros vídeos com meus roteiros. Até o final destes 15 dias, os primeiros anúncios começam a rodar no Instagram.</p>
+                            <p><strong class="text-brand-navy">Dias 16 a 30 (Primeiros Contatos):</strong> Os clientes começam a chamar. Vamos ajustar juntos o que você fala no WhatsApp para garantir que eles comprem.</p>
+                        </div>
+                    </div>
+
+                    <!-- Mês 2 -->
+                    <div class="mb-12 relative">
+                        <div class="absolute -left-[45px] top-1 w-6 h-6 rounded-full bg-brand-gold border-4 border-white shadow-md flex items-center justify-center text-[10px] text-white font-bold">2</div>
+                        <h4 class="text-2xl font-serif-main text-brand-navy mb-3">Mês 2: Aceleração e Ajustes Rápidos</h4>
+                        <div class="text-brand-text-light bg-brand-cream p-6 rounded-2xl border border-gray-100 shadow-sm">
+                            <p>
+                                Com tudo no ar, a roda começa a girar. Nós vamos olhar os números todos os dias para ver qual anúncio traz os melhores clientes em Miami. Vamos colocar dinheiro no que funciona e desligar o que não funciona. O seu Instagram não para de postar, e você começa a fechar vendas com mais facilidade.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mês 3 -->
+                    <div class="relative">
+                        <div class="absolute -left-[45px] top-1 w-6 h-6 rounded-full bg-brand-gold border-4 border-white shadow-md flex items-center justify-center text-[10px] text-white font-bold">3</div>
+                        <h4 class="text-2xl font-serif-main text-brand-navy mb-3">Mês 3: A Rotina da Gestora</h4>
+                        <div class="text-brand-text-light bg-brand-cream p-6 rounded-2xl border border-gray-100 shadow-sm">
+                            <p>
+                                A máquina já está funcionando no ritmo certo. Os pacientes chegam de forma constante todos os dias. O seu único foco passa a ser atender quem chega e administrar a clínica. Fechamos os 90 dias com o sistema montado, pronto para você ganhar dinheiro com segurança e sem depender da sorte.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 7: O ACORDO DE PARCERIA (OFERTA) -->
+        <section class="py-24 px-6">
+            <div class="container mx-auto max-w-4xl">
+                <div class="glass-card rounded-[3rem] p-10 md:p-16 fade-in-element relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand-navy text-brand-gold px-8 py-2 rounded-bl-3xl font-bold uppercase text-xs tracking-widest shadow-lg">
+                        Acordo Simples e Claro
+                    </div>
+
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl md:text-5xl font-serif-main text-brand-navy mb-4">A Nossa Parceria</h2>
+                        <p class="font-serif-accent italic text-xl text-brand-text-light">
+                            Feito para que possamos crescer juntos.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 mb-12">
+                        <!-- Fee Fixo -->
+                        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 relative">
+                            <div class="text-center md:text-left">
+                                <h4 class="text-xl font-bold text-brand-navy uppercase tracking-widest mb-1">Fee Base</h4>
+                                <p class="text-brand-text-light text-sm">Para construir todo o sistema, tráfego e edição.</p>
+                            </div>
+                            <div class="text-center md:text-right">
+                                <span class="text-4xl font-serif-main text-brand-gold font-bold">R$ 2.000</span>
+                                <p class="text-xs text-brand-text-light uppercase tracking-widest mt-1">/ mês (Ciclo de 90 Dias)</p>
+                            </div>
+                        </div>
+
+                        <!-- Sinal de MAIS visual -->
+                        <div class="flex justify-center -my-2 relative z-10">
+                            <div class="w-10 h-10 bg-brand-navy rounded-full flex items-center justify-center text-brand-gold font-bold border-4 border-brand-cream">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+
+                        <!-- Variable -->
+                        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 relative">
+                            <div class="text-center md:text-left">
+                                <h4 class="text-xl font-bold text-brand-navy uppercase tracking-widest mb-1">Taxa de Sucesso</h4>
+                                <p class="text-brand-text-light text-sm">Eu só ganho se o sistema te fizer vender.</p>
+                            </div>
+                            <div class="text-center md:text-right">
+                                <span class="text-5xl font-serif-main text-brand-navy font-bold">10%</span>
+                                <p class="text-xs text-brand-text-light uppercase tracking-widest mt-1">sobre as vendas geradas pela internet</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-cream border border-brand-gold-light p-8 rounded-2xl mb-10 text-center">
+                        <p class="text-sm text-brand-navy leading-relaxed mb-4">
+                            Cobrando apenas esses 10%, eu consigo te ajudar com todas as ferramentas extras (como configurar o Square para o dinheiro cair na sua conta e organizar os agendamentos) <strong class="text-brand-gold">sem te cobrar nada a mais por isso</strong>.
+                        </p>
+                        <p class="font-serif-accent italic text-xl text-brand-navy">
+                            Se o sistema te render US$ 10.000 extras, você fica com US$ 9.000 limpos, que antes nem existiam.
+                        </p>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="https://wa.me/SEUNUMERO" target="_blank" class="btn-elegant inline-block px-12 py-5 rounded-full font-bold uppercase tracking-widest text-sm">
+                            Iniciar o Master Plan
+                        </a>
+                        <p class="mt-6 text-xs text-brand-text-light uppercase tracking-widest">
+                            Pagamento fácil via Wise, Pix ou Transferência Bancária.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-navy text-brand-cream text-center py-12 text-xs uppercase tracking-widest opacity-90">
+        Zen Body Healing &copy; 2026 Strategy | Miami, FL - Confidencial
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const fadeInElements = document.querySelectorAll('.fade-in-element');
+            const fadeInObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            fadeInElements.forEach(element => fadeInObserver.observe(element));
+
+            const subtitleSpan = document.getElementById('animated-subtitle-span');
+            if (subtitleSpan) {
+                const svgPath = subtitleSpan.querySelector('.draw-circle-path');
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            svgPath.classList.add('draw-circle-animation');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(subtitleSpan);
+            }
+        });
+    </script>
+</body>
+</html>
